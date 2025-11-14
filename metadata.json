@@ -1,0 +1,5 @@
+{
+  "name": "Live Web & React Compiler",
+  "description": "A real-time web compiler that allows you to write and preview HTML, JavaScript, and React code instantly in a simulated mobile view. Perfect for quick prototyping and learning.",
+  "requestFramePermissions": []
+}

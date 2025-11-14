@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar for the code editor for webkit browsers */
+.code-editor-container ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.code-editor-container ::-webkit-scrollbar-track {
+  background: #2d2d2d;
+}
+.code-editor-container ::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}
+.code-editor-container ::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+.prism-editor__textarea:focus {
+  outline: none;
+}
+body {
+    background-color: #111827; /* bg-gray-900 */
+}
